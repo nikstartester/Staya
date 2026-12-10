@@ -1,6 +1,8 @@
 package com.xando.core.network.di
 
 import android.content.Context
+import com.xando.core.common.network.NetworkMonitor
+import com.xando.core.network.NetworkChecker
 import com.xando.core.network.auth.TokenStorage
 import com.xando.core.network.client.HttpClientFactory
 import com.xando.core.network.client.NetworkConfig
@@ -19,6 +21,10 @@ import javax.inject.Singleton
 @Module
 @InstallIn(SingletonComponent::class)
 object NetworkModule {
+
+    /** Общий контракт сети для сценариев, которым не нужен доступ к HTTP-клиенту. */
+    @Provides
+    fun provideNetworkMonitor(networkChecker: NetworkChecker): NetworkMonitor = networkChecker
 
     /** @SelfDocumented */
     @Provides

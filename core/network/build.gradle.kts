@@ -10,6 +10,7 @@ android {
 }
 
 dependencies {
+    api(project(":core:common"))
     implementation(project(":core:api-models"))
 
     // Ktor client

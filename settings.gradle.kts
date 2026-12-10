@@ -14,6 +14,10 @@ pluginManagement {
     }
 }
 
+plugins {
+    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
+}
+
 @Suppress("UnstableApiUsage")
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
@@ -50,6 +54,7 @@ include(":domain:image")
 //Features:
 include(":feature:auth")
 include(":feature:pet-breed-picker")
+include(":feature:pet-details")
 include(":feature:pet-form")
 include(":feature:pet-interests-picker")
 include(":feature:pet-list")

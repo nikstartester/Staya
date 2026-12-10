@@ -101,7 +101,7 @@ fun PetListScreen(
             isEmptyState = state.isEmptyStubVisible,
             modifier = Modifier.padding(paddingValues),
             stubTextRes = R.string.pet_list_empty_list_text,
-            stubIconRes = R.drawable.pet_list_empty_list_placeholder,
+            stubIconRes = R.drawable.placeholder_pets,
             contentPadding = PaddingValues(start = 16.dp, top = 16.dp, end = 16.dp, bottom = 80.dp),
             verticalArrangement = Arrangement.spacedBy(2.dp),
             onRefresh = viewModel::onRefresh

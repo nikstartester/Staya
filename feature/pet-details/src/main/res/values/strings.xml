@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pet_details_back">Back</string>
+    <string name="pet_details_edit">Edit pet details</string>
+    <!-- Name and age: "Bruno, 1 year and 8 months" -->
+    <string name="pet_details_title">%1$s, %2$s</string>
+
+    <!-- Relations -->
+    <string name="pet_details_relation_friends">Friends</string>
+    <string name="pet_details_relation_not_friends">Not friends</string>
+    <string name="pet_details_friends_count_label">Friends</string>
+    <string name="pet_details_not_friends_count_label">Not friends</string>
+    <string name="pet_details_relation_friends_saved">You\'re friends now</string>
+    <string name="pet_details_relation_not_friends_saved">Marked: not friends</string>
+    <string name="pet_details_relation_removed">Mark removed</string>
+
+    <!-- Breed, sex and weight: "Golden Retriever. Boy, 32 kg." -->
+    <string name="pet_details_breed_line">%1$s. %2$s, %3$s kg.</string>
+
+    <!-- Owners -->
+    <string name="pet_details_owners_label">Owners:</string>
+    <string name="pet_details_owners_separator">", "</string>
+    <string name="pet_details_owners_last_separator">" and "</string>
+    <string name="pet_details_owners_more">and %d more</string>
+    <string name="pet_details_owners_manage">Manage</string>
+    <string name="pet_details_owners_view">Owners</string>
+
+    <!-- Actions -->
+    <string name="pet_details_reminders">Reminders</string>
+    <string name="pet_details_reminders_none">none active</string>
+    <plurals name="pet_details_reminders_active">
+        <item quantity="one">%d active</item>
+        <item quantity="other">%d active</item>
+    </plurals>
+    <string name="pet_details_add_reminder">Add reminder</string>
+    <string name="pet_details_delete">Remove from the pack</string>
+
+    <!-- Delete dialog -->
+    <string name="pet_details_delete_dialog_title">Remove the pet from the pack?</string>
+    <string name="pet_details_delete_dialog_text">The card, reminders and walk history will be deleted for all co-owners. This can\'t be undone.</string>
+    <string name="pet_details_delete_dialog_confirm">Remove</string>
+    <string name="pet_details_delete_dialog_dismiss">Cancel</string>
+
+    <!-- Loading -->
+    <string name="pet_details_load_error">Couldn\'t load the card</string>
+    <string name="pet_details_retry">Retry</string>
+    <string name="pet_details_unavailable">This card is no longer available</string>
+</resources>

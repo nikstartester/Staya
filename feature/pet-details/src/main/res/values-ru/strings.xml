@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pet_details_back">Назад</string>
+    <string name="pet_details_edit">Изменить данные питомца</string>
+    <!-- Кличка и возраст: «Бруно, 1 год и 8 месяцев» -->
+    <string name="pet_details_title">%1$s, %2$s</string>
+
+    <!-- Отметки -->
+    <string name="pet_details_relation_friends">Дружим</string>
+    <string name="pet_details_relation_not_friends">Не дружим</string>
+    <string name="pet_details_friends_count_label">Дружат</string>
+    <string name="pet_details_not_friends_count_label">Не дружат</string>
+    <string name="pet_details_relation_friends_saved">Теперь дружите</string>
+    <string name="pet_details_relation_not_friends_saved">Отмечено: не дружите</string>
+    <string name="pet_details_relation_removed">Отметка снята</string>
+
+    <!-- Порода, пол и вес: «Золотистый ретривер. Мальчик, 32 кг.» -->
+    <string name="pet_details_breed_line">%1$s. %2$s, %3$s кг.</string>
+
+    <!-- Хозяева -->
+    <string name="pet_details_owners_label">Хозяева:</string>
+    <string name="pet_details_owners_separator">", "</string>
+    <string name="pet_details_owners_last_separator">" и "</string>
+    <string name="pet_details_owners_more">и ещё %d</string>
+    <string name="pet_details_owners_manage">Управлять</string>
+    <string name="pet_details_owners_view">Хозяева</string>
+
+    <!-- Действия -->
+    <string name="pet_details_reminders">Напоминания</string>
+    <string name="pet_details_reminders_none">нет активных</string>
+    <plurals name="pet_details_reminders_active">
+        <item quantity="one">%d активное</item>
+        <item quantity="few">%d активных</item>
+        <item quantity="many">%d активных</item>
+        <item quantity="other">%d активного</item>
+    </plurals>
+    <string name="pet_details_add_reminder">Добавить напоминание</string>
+    <string name="pet_details_delete">Убрать из стаи</string>
+
+    <!-- Диалог удаления -->
+    <string name="pet_details_delete_dialog_title">Убрать питомца из стаи?</string>
+    <string name="pet_details_delete_dialog_text">Карточка, напоминания и история прогулок будут удалены у всех совладельцев. Восстановить не получится.</string>
+    <string name="pet_details_delete_dialog_confirm">Убрать</string>
+    <string name="pet_details_delete_dialog_dismiss">Отмена</string>
+
+    <!-- Загрузка -->
+    <string name="pet_details_load_error">Не удалось загрузить карточку</string>
+    <string name="pet_details_retry">Повторить</string>
+    <string name="pet_details_unavailable">Карточка больше недоступна</string>
+</resources>
